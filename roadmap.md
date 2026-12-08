@@ -1,0 +1,4 @@
+- [ ] Build the NIFTY / Bank NIFTY 5-minute live-signal dashboard with a clear disconnected state until Angel One data is authorized.
+- [ ] Add a private, persistent signal journal with owner-scoped access.
+- [ ] Prepare secure Angel One SmartAPI integration; request broker credentials only through the secure form.
+- [ ] Verify desktop/mobile views, the journal flow, tests, and current preview build.
