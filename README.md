@@ -1,14 +1,22 @@
-# Welcome to your Lovable project
+# Nifty Signal Desk
+
+I want to make an app for my live trading using AI. So all the features like it will calculate every trend and give me the best call and put for the option trading.
+
+Market: India, Nifty / Bank Nifty options.
+Broker: Angel One (SmartAPI) for live market data.
+Execution: Signal only, I trade (I place orders myself in Angel One; the app does not place orders).
+
+Yes, build it for intraday signals on 5-minute candles, starting with the live trend dashboard and signal journal.
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/605f480d-cf83-4432-82c3-ffe43a6b141e).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +28,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
